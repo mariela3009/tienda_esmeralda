@@ -1,0 +1,13 @@
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\bin\Debug\TiendasEsmeralda.exe.config
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\bin\Debug\TiendasEsmeralda.exe
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\bin\Debug\TiendasEsmeralda.pdb
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.csproj.AssemblyReference.cache
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.Form1.resources
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.Form2.resources
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.Form3.resources
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.Form4.resources
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.Properties.Resources.resources
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.csproj.GenerateResource.cache
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.csproj.CoreCompileInputs.cache
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.exe
+C:\Users\Mariela\source\repos\TiendasEsmeralda\TiendasEsmeralda\obj\Debug\TiendasEsmeralda.pdb

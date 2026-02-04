@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|c:\\users\\mariela\\source\\repos\\tiendasesmeralda\\tiendasesmeralda\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form4.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form4.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form5.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form5.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form3.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form3.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form5.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form5.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\form4.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\form4.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\tiendasesmeralda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A711CAF-70ED-4369-8FA9-7C33A777963E}|TiendasEsmeralda\\TiendasEsmeralda.csproj|solutionrelative:tiendasesmeralda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1186,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form6.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form6.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form6.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form6.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendasEsmeralda\\Form6.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T22:46:21.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form7.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form7.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form7.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form7.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form7.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T23:47:25.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form7.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form7.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form7.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form7.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendasEsmeralda\\Form7.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T23:41:06.192Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form6.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form6.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form6.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form6.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAEwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T23:08:13.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form5.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form5.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAlwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T22:10:39.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form3.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:41:41.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form3.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.Designer.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form3.Designer.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.Designer.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form3.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:32:41.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form3.resx",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.resx",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form3.resx",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.resx",
+              "RelativeToolTip": "TiendasEsmeralda\\Form3.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-21T20:32:41.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form5.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.Designer.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form5.Designer.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.Designer.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form5.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:32:41.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form5.resx",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.resx",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form5.resx",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.resx",
+              "RelativeToolTip": "TiendasEsmeralda\\Form5.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-21T20:32:41.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form4.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.Designer.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form4.Designer.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.Designer.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form4.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:32:36.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form4.resx",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.resx",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form4.resx",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.resx",
+              "RelativeToolTip": "TiendasEsmeralda\\Form4.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-21T20:32:35.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form4.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T15:05:29.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form5.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form5.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form5.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendasEsmeralda\\Form5.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T22:29:02.841Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form4.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form4.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form4.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendasEsmeralda\\Form4.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T23:14:52.578Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form3.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendasEsmeralda\\Form3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T23:00:52.681Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form2.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form2.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form2.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form2.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvx0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:38:05.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form2.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form2.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendasEsmeralda\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:36:24.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form1.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form1.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form1.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Form1.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:23:23.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Program.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Program.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Program.cs",
+              "RelativeToolTip": "TiendasEsmeralda\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:04:40.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form1.cs",
+              "RelativeDocumentMoniker": "TiendasEsmeralda\\Form1.cs",
+              "ToolTip": "C:\\Users\\Mariela\\source\\repos\\TiendasEsmeralda\\TiendasEsmeralda\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendasEsmeralda\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T19:20:36.302Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
